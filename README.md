@@ -21,9 +21,8 @@ Planilha com as decisões do segundo filtro (inclusão ou exclusão e classifica
 - Registros avaliados no primeiro filtro: 943
 - Estudos avaliados no segundo filtro: 137
 - Formulários de extração preenchidos: 75
-- Data da extração: 09/11/2026
+
 ## Observações
  
-- Os nomes dos autores dos formulários foram omitidos.
 - O repositório contém apenas os dados do segundo filtro. O manuscrito não faz parte deste repositório.
  
