@@ -12,6 +12,10 @@ Formulários de extração padronizados, um por estudo, preenchidos com as evid�
  
 Cada arquivo é nomeado como `Formulário_Extração_CAT-NNN_<início do título do estudo>.docx`, em que `CAT-NNN` é o código do estudo no catálogo do mapeamento.
  
+### `artigos/`
+ 
+Textos dos 75 estudos incluídos no segundo filtro, em formato `.pdf`, um por estudo. Cada arquivo é nomeado pelo código do estudo (por exemplo, `CAT-003.pdf`), o mesmo usado nas fichas e na planilha de controle.
+ 
 ### Planilha de controle
  
 Planilha com as decisões do segundo filtro (inclusão ou exclusão e classificação) para os 137 estudos avaliados nessa etapa.
@@ -24,5 +28,4 @@ Planilha com as decisões do segundo filtro (inclusão ou exclusão e classifica
 
 ## Observações
  
-- O repositório contém apenas os dados do segundo filtro. O manuscrito não faz parte deste repositório.
- 
+- O repositório contém apenas os dados do segundo filtro. 
